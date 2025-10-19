@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+      "jsx": "react-jsx",
+      "target": "ES2020",
+      "module": "ESNext",
+      "moduleResolution": "Bundler",
+      "allowJs": true,
+      "checkJs": false,
+      "types": [],
+      "skipLibCheck": true,
+      "baseUrl": "src",
+      "paths": {
+        "@/*": ["*"],
+        "@pages/*": ["pages/*"],
+        "@components/*": ["components/*"],
+        "@assets/*": ["assets/*"],
+        "@services/*": ["services/*"],
+        "@hooks/*": ["hooks/*"]
+      },
+    },
+    "include": ["src"],
+    "exclude": ["node_modules", "dist"]
+  }
+  
